@@ -745,3 +745,4 @@ footer .footer-social a:hover{ color: var(--accent); }
 
 .sezane-photos{ display: flex; gap: 10px; max-width: 420px; margin-top: 18px; }
 .sezane-photos img{ flex-basis: 0; min-width: 0; width: 100%; height: auto; border-radius: 6px; }
+.sezane-cap{ font-size: 0.78rem; opacity: .7; margin-top: 8px; }
