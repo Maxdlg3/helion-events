@@ -742,3 +742,6 @@ footer .footer-social a:hover{ color: var(--accent); }
 .fab-wa{ background: #25D366; color: #fff; }
 .fab-tel{ background: var(--accent); color: #111; }
 @media (min-width: 900px){ .contact-fab{ right: 24px; bottom: 24px; } }
+
+.sezane-photos{ display: flex; gap: 10px; max-width: 420px; margin-top: 18px; }
+.sezane-photos img{ flex-basis: 0; min-width: 0; width: 100%; height: auto; border-radius: 6px; }
