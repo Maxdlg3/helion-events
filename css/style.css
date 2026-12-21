@@ -772,6 +772,9 @@ a.ref-shot:hover img{ transform: scale(1.03); }
 .refs-page .ref-block:first-child{ margin-top: 0; }
 .ref-split{ display: grid; grid-template-columns: minmax(0,1fr) minmax(0,520px); gap: clamp(28px,5vw,64px); align-items: center; }
 .ref-split .ref-head{ margin-bottom: 0; }
+.ref-video{ position: relative; width: 100%; max-width: 360px; justify-self: end; aspect-ratio: 9/16; border-radius: 6px; overflow: hidden; border: 1px solid var(--border); background: #000; }
+.ref-video iframe{ position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+@media (max-width: 860px){ .ref-video{ justify-self: center; } }
 .ref-photo{ display: block; border-radius: 6px; overflow: hidden; }
 .ref-photo img{ width: 100%; height: auto; display: block; }
 .refs-teaser-head{ display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: clamp(24px, 3vw, 36px); }
