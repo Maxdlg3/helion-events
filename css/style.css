@@ -746,13 +746,24 @@ footer .footer-social a:hover{ color: var(--accent); }
 .sezane-photos{ display: flex; gap: 12px; }
 .sezane-photos img{ flex-basis: 0; min-width: 0; width: 100%; height: auto; border-radius: 6px; }
 .sezane-cap{ font-size: 0.78rem; opacity: .7; margin-top: 8px; }
-.brand-cards{ display: grid; grid-template-columns: repeat(2, minmax(0, 420px)); gap: clamp(16px, 3vw, 32px); margin-top: clamp(28px, 4vw, 40px); }
-.brand-card{ margin: 0; }
-.brand-card img{ width: 100%; height: auto; aspect-ratio: 3/4; object-fit: cover; display: block; border-radius: 6px; }
-.brand-card figcaption{ margin-top: 12px; font-size: 0.86rem; color: var(--fg-muted); line-height: 1.5; }
-.brand-card figcaption strong{ color: var(--fg); font-weight: 500; }
-.brand-card figcaption span{ display: block; font-size: 0.8rem; opacity: .8; }
-@media (max-width: 600px){ .brand-cards{ grid-template-columns: 1fr 1fr; gap: 12px; } .brand-card figcaption span{ display: none; } }
+.refs .reference-text{ margin-bottom: clamp(8px, 2vw, 16px); }
+.ref-block{ margin-top: clamp(44px, 6vw, 72px); }
+.ref-head{ max-width: 720px; margin-bottom: 20px; }
+.ref-cat{ display: block; font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+.ref-head h3{ font-family: var(--font-display); font-weight: 400; font-size: clamp(1.25rem, 2.2vw, 1.6rem); line-height: 1.25; margin: 0 0 10px; }
+.ref-head p{ font-size: 0.92rem; line-height: 1.7; }
+.ref-head strong{ color: var(--fg); font-weight: 500; }
+.ref-strip.reference-gallery{ display: flex; align-items: flex-start; gap: 10px; margin-top: 0; }
+.ref-shot{ position: relative; flex-basis: 0; min-width: 0; border-radius: 6px; overflow: hidden; display: block; }
+.ref-strip .reference-item img{ position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; }
+.ref-strip .reference-item[hidden]{ display: none; }
+.ref-cap{ position: absolute; left: 0; right: 0; bottom: 0; padding: 48px 18px 16px; background: linear-gradient(to top, rgba(10,10,9,0.85), rgba(10,10,9,0)); font-size: 0.8rem; color: var(--fg-muted); pointer-events: none; }
+.ref-cap strong{ display: block; font-family: var(--font-display); font-weight: 400; font-size: 1.15rem; color: var(--fg); margin-bottom: 2px; }
+@media (max-width: 700px){
+  .ref-strip.reference-gallery{ overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: clamp(20px, 5vw, 64px); margin-inline: calc(-1 * clamp(20px, 5vw, 64px)); padding-inline: clamp(20px, 5vw, 64px); scrollbar-width: none; }
+  .ref-strip::-webkit-scrollbar{ display: none; }
+  .ref-shot{ flex: 0 0 auto !important; height: 440px; scroll-snap-align: start; }
+}
 .brand-grid{ display: grid; grid-template-columns: minmax(0,1fr) minmax(0,520px); gap: clamp(28px,5vw,64px); align-items: center; }
 @media (max-width: 860px){ .brand-grid{ grid-template-columns: 1fr; } }
 .wedding-head{ display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; }
