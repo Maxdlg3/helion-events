@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://solorevents.com/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <video:video>
@@ -13,6 +13,11 @@
       <video:duration>73</video:duration>
     </video:video>
       <image:image>
+      <image:loc>https://solorevents.com/images/omare/saxophoniste-lancement-joaillerie-omare-ritz.webp</image:loc>
+      <image:title>Saxophoniste live pour Omaré Paris au Ritz</image:title>
+      <image:caption>Saxophoniste en live pendant le dîner de lancement de la collection de bijoux Omaré Paris au Ritz Paris</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://solorevents.com/images/sezane/duo-saxophone-guitare-boutique-sezane.webp</image:loc>
       <image:title>Duo saxophone et guitare pour Sézane</image:title>
       <image:caption>Duo saxophone et guitare live pour la maison de mode Sézane, soirée de Noël en boutique à Paris</image:caption>
