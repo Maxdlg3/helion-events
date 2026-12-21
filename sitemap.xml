@@ -5,6 +5,29 @@
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://solorevents.com/images/sezane/duo-saxophone-guitare-boutique-sezane.webp</image:loc>
+      <image:title>Duo saxophone et guitare pour Sézane</image:title>
+      <image:caption>Duo saxophone et guitare live pour la maison de mode Sézane, soirée de Noël en boutique à Paris</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://solorevents.com/images/mariage/saxophoniste-live-soiree-mariage.webp</image:loc>
+      <image:title>Saxophoniste live, soirée de mariage festive</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://solorevents.com/images/mariage/soiree-dansante-mariage-haut-de-gamme.webp</image:loc>
+      <image:title>Soirée dansante de mariage haut de gamme à Paris</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://solorevents.com/images/mariage/dj-platines-mariage-paris.webp</image:loc>
+      <image:title>DJ mariage Paris</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://solorevents.com/references/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
     <video:video>
       <video:thumbnail_loc>https://solorevents.com/images/solor-ritz-reel-poster.jpg</video:thumbnail_loc>
       <video:title>Solor au Ritz Paris : saxophone live et DJ</video:title>
@@ -12,7 +35,7 @@
       <video:content_loc>https://solorevents.com/videos/solor-ritz-reel.mp4</video:content_loc>
       <video:duration>73</video:duration>
     </video:video>
-      <image:image>
+    <image:image>
       <image:loc>https://solorevents.com/images/omare/saxophoniste-lancement-joaillerie-omare-ritz.webp</image:loc>
       <image:title>Saxophoniste live pour Omaré Paris au Ritz</image:title>
       <image:caption>Saxophoniste en live pendant le dîner de lancement de la collection de bijoux Omaré Paris au Ritz Paris</image:caption>
@@ -28,16 +51,24 @@
       <image:caption>Concert intimiste saxophone et guitare lors d'un événement de marque Sézane à Paris</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://solorevents.com/images/mariage/saxophoniste-live-soiree-mariage.webp</image:loc>
-      <image:title>Saxophoniste live, soirée de mariage festive</image:title>
+      <image:loc>https://solorevents.com/images/ritz-arendt-medernach/saxophoniste-live-cocktail-ritz.webp</image:loc>
+      <image:title>Saxophoniste live au cocktail, Ritz Paris</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://solorevents.com/images/mariage/soiree-dansante-mariage-haut-de-gamme.webp</image:loc>
-      <image:title>Soirée dansante de mariage haut de gamme à Paris</image:title>
+      <image:loc>https://solorevents.com/images/ritz-arendt-medernach/dj-platines-ritz-paris.webp</image:loc>
+      <image:title>DJ aux platines, Salon d'Été du Ritz Paris</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://solorevents.com/images/mariage/dj-platines-mariage-paris.webp</image:loc>
-      <image:title>DJ mariage Paris</image:title>
+      <image:loc>https://solorevents.com/images/ritz-arendt-medernach/saxophone-dj-live-salon-ritz.webp</image:loc>
+      <image:title>Saxophone live et DJ au Ritz Paris</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://solorevents.com/images/ritz-arendt-medernach/duo-saxophoniste-dj-ritz-paris.webp</image:loc>
+      <image:title>Duo saxophoniste et DJ au Ritz Paris</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://solorevents.com/images/ritz-arendt-medernach/cocktail-grand-jardin-ritz-paris.webp</image:loc>
+      <image:title>Cocktail d'entreprise dans le jardin du Ritz Paris</image:title>
     </image:image>
   </url>
   <url>
